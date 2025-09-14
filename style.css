@@ -1,0 +1,68 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Cardo:ital,wght@0,400;0,700;1,400&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nata+Sans:wght@100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Quicksand:wght@300..700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sora:wght@100..800&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Cardo:ital,wght@0,400;0,700;1,400&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nata+Sans:wght@100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Quicksand:wght@300..700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sora:wght@100..800&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+:root{
+    --font-family-meriwhether:"Merriweather", serif;
+    --main-color:#FFDF9E;
+}
+.container{
+    width: 1560px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+header{
+    width: 100%;
+    height: 80px;
+    margin-top: -29px;
+}
+.parent{
+    width: 100%;
+    height: 100%;
+    background-image: url(./images/Главная\ картинка.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    filter: blur(10px);  
+    position: relative;
+}
+.hrefs{
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  z-index:2;
+  top: 70%;
+}
+.hrefs a{
+    text-decoration: none;
+    color:#fff;
+    font-size: 14px;
+
+}
+    .my-background-element {
+        background-image: url('path/to/your/image.jpg');
+        background-size: cover;
+        background-position: center;
+        filter: blur(0px); /* Adjust the pixel value for desired blur intensity */
+    }
+header img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: top;
+    filter: blur(5px);
+}
+.div{
+    background-image: url(./images/Главная\ картинка.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;    
+    width: 100%;
+    height: 750px;
+}
